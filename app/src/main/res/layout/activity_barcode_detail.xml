@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F5F7"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F4F5F7"
+        android:paddingHorizontal="8dp"
+        android:title="@string/barcode_detail"
+        android:titleTextColor="#121416"
+        app:navigationIcon="@drawable/ic_back_dark" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/libraryNameText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall"
+            android:textColor="#121416"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/memberNameText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textColor="#66707A" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_sheet"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <FrameLayout
+                android:id="@+id/barcodePanel"
+                android:layout_width="match_parent"
+                android:layout_height="252dp"
+                android:background="@drawable/bg_barcode_panel_wallet"
+                android:padding="20dp">
+
+                <ImageView
+                    android:id="@+id/barcodeDecorationTopStart"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:layout_gravity="top|start"
+                    android:layout_marginStart="-16dp"
+                    android:layout_marginTop="-12dp"
+                    android:alpha="0.92"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/barcodeDecorationTopEnd"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="top|end"
+                    android:layout_marginTop="-10dp"
+                    android:layout_marginEnd="-16dp"
+                    android:alpha="0.9"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/barcodeDecorationBottomStart"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_gravity="bottom|start"
+                    android:layout_marginStart="-16dp"
+                    android:layout_marginBottom="-14dp"
+                    android:alpha="0.94"
+                    android:contentDescription="@null"
+                    android:rotation="-8"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/barcodeDecorationBottomEnd"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="bottom|end"
+                    android:layout_marginEnd="-18dp"
+                    android:layout_marginBottom="-16dp"
+                    android:alpha="0.94"
+                    android:contentDescription="@null"
+                    android:rotation="12"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/barcodeImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="148dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_barcode_surface"
+                    android:contentDescription="@string/barcode"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="18dp"
+                    android:scaleType="fitXY" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/memberNumberText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:maxLines="1"
+                android:autoSizeTextType="uniform"
+                android:autoSizeMinTextSize="16sp"
+                android:autoSizeMaxTextSize="30sp"
+                android:autoSizeStepGranularity="1sp"
+                android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall"
+                android:textColor="#111111"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

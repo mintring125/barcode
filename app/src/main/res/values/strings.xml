@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">나은이의 대출증 지갑</string>
+    <string name="main_title">Library Wallet</string>
+    <string name="main_subtitle">아이 손에 바로 꺼낼 수 있는 도서관 패스</string>
+    <string name="page_indicator">%1$d / %2$d</string>
+    <string name="no_cards">저장된 카드 없음</string>
+    <string name="empty_state">오른쪽 아래 버튼으로 첫 카드를 추가하세요.</string>
+    <string name="add_card">패스 추가</string>
+    <string name="save_card">저장하기</string>
+    <string name="scan_card">카메라로 스캔</string>
+    <string name="scan_placeholder">카메라 스캔 준비 중입니다.</string>
+    <string name="add_description">회원번호는 추정하지 말고, 카드에 적힌 숫자만 직접 입력하세요.</string>
+    <string name="library_name">도서관 이름</string>
+    <string name="member_name">이름</string>
+    <string name="member_number">회원번호</string>
+    <string name="required_message">필수 입력입니다.</string>
+    <string name="barcode_detail">바코드 크게 보기</string>
+    <string name="barcode">바코드</string>
+    <string name="card_preview">도서관 카드 미리보기</string>
+    <string name="tap_to_open">탭하면 전체 화면으로 보여줍니다.</string>
+    <string name="wallet_pass">PASS</string>
+    <string name="scanner_title">카드를 카메라에 맞춰주세요</string>
+    <string name="scanner_description">바코드가 중앙 흰 영역에 들어오면 회원번호를 자동으로 채웁니다.</string>
+    <string name="close_scanner">스캔 닫기</string>
+    <string name="camera_permission_denied">카메라 권한이 필요합니다.</string>
+    <string name="scanner_failed">카메라를 시작하지 못했습니다.</string>
+    <string name="scanner_success">회원번호를 읽었습니다.</string>
+</resources>

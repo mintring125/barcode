@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wallet_dark">#0D1014</color>
+    <color name="wallet_mid">#202834</color>
+    <color name="wallet_light">#F4F5F7</color>
+</resources>
